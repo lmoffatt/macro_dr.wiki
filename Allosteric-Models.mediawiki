@@ -36,13 +36,94 @@ struct Conformational_change
           Conformational_change,
           Vector_Space<Conformational_change_label, Agonist_dependency>> {}
 ```
+Conformational_change_label is just a typed string
+```c++
+struct Conformational_change_label
+    : public var::Constant<Conformational_change_label, std::string> 
+```
+
+Agonist_dependency may indicate a single agonist dependency 
+```c++
+struct Agonist_dependency
+    : public Constant<Agonist_dependency, std::optional<Agonist_label>> {};
+```
+Agonist_label is a typed string:
+
+```c++
+struct Agonist_label : public Constant<Agonist_label, std::string> {};
+```
+
+
+so, a Conformational_change contains the following info: a dedicated label that would work as an identifier and the information of which agonist (if any) this conformational change depends on. (so, multiple agonists should be indicated in the model with one conformational change by agonist). 
+
+The conformational change scheme is just the list of all the conformational changes that the Conformational model considers. 
+
+
+Now we have also the Conformational_interaction_scheme, which is a typed vector of Conformational_interaction 
+
+```c++
+struct Conformational_interaction_scheme
+    : public Constant<Conformational_interaction_scheme,
+                      std::vector<Conformational_interaction>> {};
+
+```
+that is the list of all the conformational interactions that are defined in the model
+
+
+```c++
+struct Conformational_interaction
+    : public Constant<Conformational_interaction,
+                      Vector_Space<Conformational_interaction_label,
+                                   Conformational_interaction_players,
+                                   Conformational_interaction_positions>> 
+```
+Conformational_interaction has 
+
+1)a dedicated label Conformational_interaction_label
+
+```c++
+struct Conformational_interaction_label
+    : public Constant<Conformational_interaction_label, std::string> {};
+```
+
+2) a list of conformational changes that interact, the Conformational_interaction_players
+```c++
+struct Conformational_interaction_players
+    : public Constant<Conformational_interaction_players,
+                      std::vector<Conformational_change_label>> 
+```
+(here we see the Conformational_change_label that is defined previously)
+
+
+and the actual position within the conformational_change_scheme of the conformations active during each interaction
+
+```c++
+struct Conformational_interaction_positions
+    : public Constant<Conformational_interaction_positions,
+                      std::vector<std::vector<Conformational_position>>> {}
+
+```
+
+each position is the position within the conformational_change_vector
+```c++
+struct Conformational_position
+    : public Constant<Conformational_position, std::size_t> {}
+```
+
+the Conformational_interaction_positions is a vector of vector. Each inner vector is made of the positions of a single independent interaction. The outer vector is the list of all the possible interactions (that are not distinguishable in terms of contribution to the kinetics, all having the same multiplicative constant). 
+For instance in the interaction between binding and gating, we will have one interaction for each binding site. 
+
+
+Finally we have a similar arrangement for describing the conductance, the Conductance_interaction_scheme
 
 ```
 ```
-```
+
 ```
 ```
 
 ```
+```
 
-
+```
+```
