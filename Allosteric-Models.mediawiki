@@ -6,7 +6,9 @@ So, we define a Conformational_model_standarized as
 ```C++
 struct Conformational_model_standarized: public Constant<
           Conformational_model,
-          Vector_Space<N_St, Conformational_model_scheme, Conformational_states,
+          Vector_Space<N_St, 
+                       Conformational_model_scheme, 
+                       Conformational_states,
                        Conformational_transition_list,
                        Conformation_change_standard_map>> {};
 ```
@@ -271,8 +273,17 @@ struct Conformational_transition_direction
 
 ```
 
-2)
 
-3)
+
 ```c++
+struct Conformation_change_standard_map
+    : public Constant<Conformation_change_standard_map,
+                      std::map<Conformational_change_label,
+                               Conformation_change_standard_state>> {};
+
+struct Conformation_change_standard_state
+    : public Constant<Conformation_change_standard_state,
+                      Conformational_interactions_domain_state> {};
+
 ```
+
