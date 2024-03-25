@@ -152,10 +152,84 @@ struct Conductance_interaction_positions
 
 
 
+the next field is the Conformational_states, minimum list of conformational_states that comply with the Conformational_change_scheme
+
+
+
+```c++
+struct Conformational_states
+    : public Constant<Conformational_states,
+                      std::vector<Vector_Space<Conformational_state_count,
+                                               Conformational_state_vector,
+                                               Conductance_state_count>>> {};
+```
+
+
+each conformational_state is described by 
+1)Conformational_state_count
+is akin to a chemical formula with the multiplicity of each Conformational_domain_state 
+```c++
+struct Conformational_state_count
+    : public Constant<Conformational_state_count,
+                      std::map<Conformational_domain_state, std::size_t>> {}
+
+```
+what is the conformational_domain_state? 
+it is the state of the states that interact with a conformational change.
+it is defined/characterized by three fields: 
+the conformational_change that we are analyzing, its state (activated or deactivated) and the 
+
+```c++
+struct Conformational_domain_state
+    : public Constant<Conformational_domain_state,
+                      Vector_Space<Conformational_change,
+                                Conformational_change_domain_state,
+                                Conformational_interactions_domain_state>> {
+
+```
+
+
+```c++
+struct Conformational_change_domain_state
+    : public Constant<Conformational_change_domain_state, bool> {};
+
+```
+
+Conformational_interactions_domain_state
+
+```c++
+struct Conformational_interactions_domain_state
+    : public Constant<
+          Conformational_interactions_domain_state,
+          std::map<Vector_Space<Conformational_interaction_index,
+                                   Conformational_interaction_subposition>,int>> {};
+```
+
+
+the conformational_interaction_index identifies the index in the confromational_interaction_scheme
+```c++
+struct Conformational_interaction_index
+    : public Constant<Conformational_interaction_index, std::size_t> {};
+
+```
+
+whereas the Conformational_interaction_subposition refers to the position of the conformational_change within the conformational_interaction
+
+```c++
+struct Conformational_interaction_subposition
+    : public Constant<Conformational_interaction_subposition, std::size_t> {};
+
+```
+
 
 ```c++
 ```
-
 ```c++
 ```
 
+
+2)
+
+3)
+```c++
+```
