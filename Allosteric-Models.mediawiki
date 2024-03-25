@@ -235,12 +235,41 @@ t
 ```c++
 struct Conductance_interaction_index
     : public Constant<Conductance_interaction_index, std::size_t> {};
-
-
 ```
+
+
 ```c++
-```
+struct Conformational_transition_list
+    : public Constant<Conformational_transition_list,
+                      std::vector<std::vector<Conformational_transition>>> {};
 
+struct Conformational_transition
+    : public Constant<
+          Conformational_transition,
+          Vector_Space<Conformational_transition_initiating_state_index,
+                       Conformational_transition_landing_state_index,
+                       Agonist_dependency, 
+                       Conformational_transition_direction,
+                       Conformational_change_label,
+                       Conformational_interactions_domain_state,
+                       Conformational_transition_mulitplicity>> {};
+
+struct Conformational_transition_initiating_state_index
+    : public Constant<Conformational_transition_initiating_state_index,
+                      Conformational_state_index> {};
+struct Conformational_transition_landing_state_index
+    : public Constant<Conformational_transition_landing_state_index,
+                      Conformational_state_index> {};
+
+struct Conformational_transition_mulitplicity
+    : public Constant<Conformational_transition_mulitplicity, std::size_t> {};
+
+struct Conformational_transition_direction
+    : public Constant<Conformational_transition_direction, bool> {};
+
+
+
+```
 
 2)
 
