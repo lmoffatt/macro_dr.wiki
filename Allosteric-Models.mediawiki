@@ -114,16 +114,48 @@ the Conformational_interaction_positions is a vector of vector. Each inner vecto
 For instance in the interaction between binding and gating, we will have one interaction for each binding site. 
 
 
-Finally we have a similar arrangement for describing the conductance, the Conductance_interaction_scheme
+Finally we have a similar arrangement for describing the conductance, the Conductance_interaction_scheme, which has an homologous structure
+of interactions but on the conductance instead of on the conformational change. 
 
-```
-```
-
-```
-```
-
-```
+```c++
+struct Conductance_interaction_scheme
+    : public Constant<Conductance_interaction_scheme,
+                      std::vector<Conductance_interaction>>{}
 ```
 
+```c++
+struct Conductance_interaction
+    : public Constant<Conductance_interaction,
+                      Vector_Space<Conductance_interaction_label,
+                                   Conductance_interaction_players,
+                                   Conductance_interaction_positions>>{}
 ```
+
+```c++
+struct Conductance_interaction_label
+    : public Constant<Conductance_interaction_label, std::string> {};
 ```
+
+```c++
+struct Conductance_interaction_players
+    : public Constant<Conductance_interaction_players,
+                      std::vector<Conformational_change_label>> {};
+
+```
+
+```c++
+struct Conductance_interaction_positions
+    : public Constant<Conductance_interaction_positions,
+                      std::vector<std::vector<Conformational_position>>> {}
+
+```
+
+
+
+
+```c++
+```
+
+```c++
+```
+
