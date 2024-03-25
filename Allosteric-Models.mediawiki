@@ -195,7 +195,7 @@ struct Conformational_change_domain_state
 
 ```
 
-Conformational_interactions_domain_state
+Conformational_interactions_domain_state indicates the number of conformational interactions of the same type (index) and position (subposition) that are applied to the conformational change.  
 
 ```c++
 struct Conformational_interactions_domain_state
@@ -221,8 +221,22 @@ struct Conformational_interaction_subposition
 
 ```
 
+the conductance state is defined as the number of 
 
 ```c++
+
+struct Conductance_state_count
+    : public Constant<Conductance_state_count,
+                      std::map<Conductance_interaction_index, std::size_t>> {};
+```
+
+t
+
+```c++
+struct Conductance_interaction_index
+    : public Constant<Conductance_interaction_index, std::size_t> {};
+
+
 ```
 ```c++
 ```
