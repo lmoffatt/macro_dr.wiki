@@ -1,0 +1,48 @@
+Macro_dr provides a template to create Allosteric Models. 
+
+The idea is the following: we consider Allosteric Models to be comprised by a set of Conformational Changes that interact. 
+
+So, we define a Conformational_model_standarized as
+```C++
+struct Conformational_model_standarized: public Constant<
+          Conformational_model,
+          Vector_Space<N_St, Conformational_model_scheme, Conformational_states,
+                       Conformational_transition_list,
+                       Conformation_change_standard_map>> {};
+```
+where 
+N_St is the number of states, 
+```c++
+class N_St : public var::Constant<N_St, std::size_t> {};
+```
+Conformational_model_scheme is
+```c++
+struct Conformational_model_scheme
+    : public Constant<Conformational_model_scheme,
+                      Vector_Space<Conformational_change_scheme,
+                                   Conformational_interaction_scheme,
+                                   Conductance_interaction_scheme>>{};
+```
+Conformational_change_scheme is
+```c++
+struct Conformational_change_scheme
+    : public Constant<Conformational_change_scheme,
+                      std::vector<Conformational_change>>
+```
+Conformational_change is
+```c++
+struct Conformational_change
+    : public Constant<
+          Conformational_change,
+          Vector_Space<Conformational_change_label, Agonist_dependency>> {}
+```
+
+```
+```
+```
+```
+```
+
+```
+
+
