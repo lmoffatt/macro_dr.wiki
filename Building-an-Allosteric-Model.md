@@ -18,9 +18,13 @@ struct Agonist_dependency_map
 
 ```
 So, we have 
+
 t_agonist_map--> a map indicating the agonist dependence of each conformational change. 
+
 t_scheme --> the vector of conformational changes. There could be several conformational changes of the same name and they are referred by their index.
+
 t_interactions --> the vector of all the conformational interactions that ocurred in this conformational model. 
+
 t_conductance--> we model the conductance as an extremely fast conformational change (like transporting few ions across the membrane) much faster than any other change so we do not bother to model its dynamics, we take it as it reaches equilibrium instantaneously. The conductance is subject to conformational interactions as any other conformational change. 
 
 
