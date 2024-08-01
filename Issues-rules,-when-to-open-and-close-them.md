@@ -29,26 +29,26 @@ If later we found that this is not the case, we open a new issue an refer to the
 We use the Issues facility to guide software development cycle of new functionalities. 
 Each stage will be indicated by a **_label_**. There are specific conditions that should be met to close each labelled issue.
 
-### Labels that indicate urgency (or lack of)
-## bug
+## Labels that indicate urgency (or lack of)
+### bug
 something that makes the program to produce erroneous results. Bug might or not be important, urgent or critical. 
 
-## critical
+### critical
 it should be solved immediately for the program to produce usable results.
 
-## urgent
+### urgent
 it has to be solved for the program to provide complete results. 
 
-## important
+### important
 it has to be solved for the program to provide comfortable results. 
 
-## unimportant
+### unimportant
 it has to be solved for aesthetically/style reasons. 
 
-## on-ice
+### on-ice
 for future development
 
-## new functionality
+### new functionality
 it brings functionalities not possible before
 
 
