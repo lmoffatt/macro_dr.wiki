@@ -1,0 +1,33 @@
+We use the Issues facility to guide software development cycle of new functionalities. 
+Each stage will be indicated by a label. There are specific conditions that should be met to close each labelled issue.
+
+### Problem definition
+1) we have to clearly define one or more ways to define the problem that the new functionality solves. 
+2) We decide which ones to formulate
+3) We should open separate issues for each problem formulation. 
+
+### formulation
+1) we should formulate the problem in clear terms, possibly in mathematical terms (in which case the equation label is also indicated), maybe in more that one way.
+2) we decided which formulations should be designed. Designs might be mathematical (equation) or not.  
+3) we open an issue for each design. 
+
+###  design
+1) we design one or more solutions, either computational (classes and functions involved) or mathematical (equations derivations, final formulae). 
+2) we decide which solutions to implement
+3) we open an issue for each implementation. 
+
+### implementation
+1) we code the implementation of a design. 
+2) the implementation should compile (label) and run (label). 
+3) we open an issue with the verification of the implementation
+
+### verification
+1) if the verification is straightforward (label), we use a single issue to define, formulate , design and implement it. If it is complex, we just define the verification. 
+2) For straightforward verification we should have implemented the verification and found a response.  
+For complex verifications we label this verification as definition an follow the rules for problem definitions. 
+
+### verification analysis
+1) We analyze the result of the verification.  Either passed the verification or failed. If passed the issue is closed and no other issue is opened. If failed we discuss further steps in terms of the appropiate level, it might fail at the implementation level in which case we open an implementation issue or it might be the case that we detect an error at a deeper level, might be the design was wrong or we formulated the wrong problem. It might be the case that alternative options being implemented or designed solve the underlying problem and the issue might be closed too. 
+
+ 
+
