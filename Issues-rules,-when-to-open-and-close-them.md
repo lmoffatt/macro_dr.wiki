@@ -11,7 +11,7 @@ we issue an issue when the following:
 
 
 
-## Responses to an issue
+## Responses to an issue and when to close it?
 An issue should drive a response.
 The response could be closed in the same issue or it might delegate the solution of the underlying problem by the creation of one or more issues.
 
