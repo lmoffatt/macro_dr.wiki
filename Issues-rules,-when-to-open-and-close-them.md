@@ -1,3 +1,10 @@
+## When to open a new issue?
+we issue an issue when the following:
+1) We find a bug or we plan some steps.
+2) If an idea of an issue comes to mind in a way that is simple to formulate, we immediately write it down.
+3) We have less than 25 open issues, we are bored and some long standing non formulated issue comes to mind.
+
+
 
 ## Responses to an issue
 An issue should drive a response.
