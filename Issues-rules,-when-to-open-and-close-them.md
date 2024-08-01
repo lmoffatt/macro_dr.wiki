@@ -45,7 +45,11 @@ it has to be solved for the program to provide comfortable results.
 ## unimportant
 it has to be solved for aesthetically/style reasons. 
 
+## on-ice
+for future development
 
+## new functionality
+it brings functionalities not possible before
 
 
 
