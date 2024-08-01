@@ -1,5 +1,24 @@
+
+## Responses to an issue
+An issue should drive a response.
+The response could be closed in the same issue or it might delegate the solution of the underlying problem by the creation of one or more issues.
+
+Issues that do not delegate are labeled _**final**_.
+
+non-final issues should be closed once we formulate the issues delegated to solve it.
+
+If we later find out that the delegated issues failed to solve the original issue, a new issue is created that reference the closed parent original issue that failed to be solved.
+
+
+final issues are closed once the problem they refer to is apparently solved.
+If later we found that this is not the case, we open a new issue an refer to the closed final issue that was not solved.
+
+
 We use the Issues facility to guide software development cycle of new functionalities. 
-Each stage will be indicated by a label. There are specific conditions that should be met to close each labelled issue.
+Each stage will be indicated by a **_label_**. There are specific conditions that should be met to close each labelled issue.
+
+
+
 
 ### Problem definition
 1) we have to clearly define one or more ways to define the problem that the new functionality solves. 
