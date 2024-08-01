@@ -1,3 +1,8 @@
+## What constitutes an Issue?
+An issue is anything (an idea, a problem, an observation, a bug, etc..) that drives macro_dr development. So anything that should be taken into account for macro_dr should be an issue.
+
+
+
 ## When to open a new issue?
 we issue an issue when the following:
 1) We find a bug or we plan some steps.
