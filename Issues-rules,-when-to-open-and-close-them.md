@@ -30,7 +30,7 @@ We use the Issues facility to guide software development cycle of new functional
 Each stage will be indicated by a **_label_**. There are specific conditions that should be met to close each labelled issue.
 
 
-
+## Which labels indicate stages of software development?
 
 ### Problem definition
 1) we have to clearly define one or more ways to define the problem that the new functionality solves. 
